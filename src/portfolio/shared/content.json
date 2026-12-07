@@ -1,0 +1,442 @@
+{
+  "profile": {
+    "name": "Dethan Eymart Siahaan",
+    "firstName": "Dethan",
+    "brand": "dethan",
+    "role": "Information Systems Student at Universitas Sriwijaya | Full-Stack Web Developer",
+    "location": "Palembang, Sumatera Selatan, Indonesia",
+    "available": true,
+    "portrait": "/images/portrait.png",
+    "portraitHover": "/images/portrait.png",
+    "intro": "Mahasiswa Sistem Informasi Fasilkom Universitas Sriwijaya yang membangun aplikasi web full-stack modern: interaktif, responsif, dan berorientasi pada solusi nyata.",
+    "about": "Saya Dethan, mahasiswa S1 Sistem Informasi Fakultas Ilmu Komputer Universitas Sriwijaya. Fokus saya adalah pengembangan aplikasi web full-stack modern, dari antarmuka yang interaktif dan responsif hingga basis data dan deployment.",
+    "aboutMore": "Di luar kelas, saya aktif sebagai Kepala Divisi Olahraga (Departemen Seni dan Olahraga) di HIMAJA Unsri dan menjadi panitia acara Sriwijaya Besanjo. Bagi saya, teknologi terbaik adalah yang benar-benar menyelesaikan masalah orang di sekitar kita.",
+    "email": "siahaanthan@gmail.com",
+    "github": "https://github.com/dethaneymartsiahaan",
+    "instagram": "https://instagram.com/thanshn_",
+    "linkedin": "https://www.linkedin.com/in/dethan-eymart-siahaan"
+  },
+  "pages": {
+    "heroGreeting": "Hi, I'm",
+    "heroLineOne": "Full-Stack",
+    "heroLineTwo": "Web Developer.",
+    "heroEyebrow": "INFORMATION SYSTEMS @ UNIVERSITAS SRIWIJAYA",
+    "aboutTitle": "Student. Builder. Problem solver.",
+    "aboutHeadline": "Belajar sistem.\nMembangun solusi.",
+    "educationTitle": "The journey so far.",
+    "educationDescription": "Perjalanan pendidikan saya, dari Kota Jambi hingga Fasilkom Universitas Sriwijaya.",
+    "frameworksTitle": "My everyday toolkit.",
+    "frameworksDescription": "Tech stack dan tools yang saya gunakan sehari-hari. Pilih satu untuk mengenalnya lebih dekat.",
+    "skillsTitle": "Good ideas.\nBuilt right.",
+    "projectsTitle": "Selected work.",
+    "projectsDescription": "Lima proyek nyata yang sudah live. Klik kartu untuk melihat ringkasan dan membuka demonya.",
+    "contactTitle": "Have an idea?\nLet's make it real.",
+    "contactDescription": "Punya ide proyek, tawaran kolaborasi, atau sekadar ingin menyapa? Hubungi saya lewat email atau sosial media.",
+    "footerNote": "Built in Palembang with curiosity."
+  },
+  "card": {
+    "heading": "UNSRI",
+    "roleText": "Information Systems UNSRI",
+    "mark": "*",
+    "titleLineOne": "INFORMATION",
+    "titleLineTwo": "SYSTEMS",
+    "editionLabel": "CLASS OF",
+    "editionYear": "2029",
+    "portrait": "/images/portrait.png",
+    "portraitHover": "/images/portrait.png",
+    "photoCaption": "DETHAN EYMART SIAHAAN",
+    "displayName": "Dethan Eymart Siahaan",
+    "identifier": "FASILKOM / UNSRI",
+    "footerLineOne": "INFORMATION SYSTEMS UNSRI",
+    "footerLineTwo": "FULL-STACK WEB DEVELOPER",
+    "strapText": "DETHAN.DEV + INFORMATION SYSTEMS UNSRI",
+    "brandText": "",
+    "logoImage": "",
+    "signatureText": "Dethan",
+    "signatureImage": "",
+    "accentColor": "#437bf0",
+    "paperColor": "#deded0",
+    "dragHint": "Tarik kartunya. Ada sedikit cerita di setiap gerakan.",
+    "keyboardHint": "Drag / arrow keys. Home to reset.",
+    "resetLabel": "Reset posisi kartu"
+  },
+  "copy": {
+    "navHome": "Home",
+    "navAbout": "About",
+    "navProjects": "Projects",
+    "navContact": "Contact",
+    "heroExplore": "Explore my work",
+    "heroContact": "Let's talk",
+    "findMe": "FIND ME ON",
+    "scrollLabel": "SCROLL TO EXPLORE",
+    "heroLocationLabel": "BASED IN",
+    "aboutEyebrow": "THE STUDENT BEHIND THE CODE",
+    "aboutSmallGreeting": "A little about me",
+    "aboutMeet": "Nice to meet you",
+    "aboutLearning": "Always learning. Always creating.",
+    "aboutToolkit": "A look at my toolkit",
+    "educationEyebrow": "EDUCATION & GROWTH",
+    "skillsEyebrow": "WHAT I BRING TO THE TABLE",
+    "skillsDescription": "Desain yang punya arah.\nKode yang punya tujuan.",
+    "frameworksEyebrow": "THE TOOLS BEHIND THE WORK",
+    "projectsEyebrow": "A FEW THINGS I'VE MADE",
+    "filterAll": "All projects",
+    "filterWeb": "Web Development",
+    "filterDesign": "UI/UX Design",
+    "projectsFootnote": "Good work comes from good conversations.",
+    "projectsConversation": "Let's start one",
+    "contactEyebrow": "LET'S CREATE SOMETHING GOOD",
+    "contactAvailable": "Terbuka untuk kolaborasi & magang",
+    "contactBusy": "Currently focused on ongoing projects",
+    "contactFormIntro": "Tell me a little about your idea.",
+    "contactName": "Nama kamu",
+    "contactNamePlaceholder": "Siapa nama kamu?",
+    "contactEmail": "Alamat email",
+    "contactEmailPlaceholder": "hello@you.com",
+    "contactMessage": "Apa yang sedang kamu pikirkan?",
+    "contactMessagePlaceholder": "Ceritakan ide, project, atau sekadar bilang halo...",
+    "contactPrivacy": "No spam. Just good conversations.",
+    "contactSubmit": "Kirim pesan",
+    "contactSending": "Mengirim...",
+    "contactSuccessEyebrow": "IT STARTS WITH A HELLO",
+    "contactSuccessTitle": "Pesanmu sudah masuk.",
+    "contactSuccessBody": "Terima kasih sudah menyapa. Saya akan membalas lewat email yang kamu berikan.",
+    "contactAnother": "Kirim pesan lainnya",
+    "footerSignoff": "ALWAYS CURIOUS.\nALWAYS CREATING.",
+    "footerCredit": "Designed & built with intention.",
+    "loadingCaption": "A LITTLE PATIENCE. GOOD THINGS ARE COMING.",
+    "projectBack": "Back to selected work",
+    "projectConcept": "Independent concept project",
+    "projectIdea": "THE IDEA",
+    "projectIdeaTitle": "Thoughtfully imagined.\nCarefully brought to life.",
+    "projectApproach": "The approach",
+    "projectUpNext": "UP NEXT",
+    "galleryLabel": "Take a closer look",
+    "projectView": "VIEW PROJECT",
+    "projectEmpty": "Belum ada project di kategori ini. Nantikan karya selanjutnya.",
+    "projectDiscipline": "THE DISCIPLINE",
+    "projectToolkit": "THE TOOLKIT",
+    "projectYear": "THE YEAR",
+    "projectVisit": "Visit website"
+  },
+  "education": [
+    {
+      "id": "unsri",
+      "school": "Universitas Sriwijaya (UNSRI)",
+      "degree": "S1 Sistem Informasi, Fakultas Ilmu Komputer (Fasilkom)",
+      "period": "2025 - Sekarang (2029)",
+      "location": "Palembang",
+      "logo": "",
+      "description": "Mendalami rekayasa perangkat lunak, pengembangan aplikasi web full-stack, basis data relasional (MySQL/MariaDB), jaringan komputer, pemodelan proses bisnis (BPMN), serta aktif mengembangkan berbagai proyek web digital dan berorganisasi di HIMAJA Unsri."
+    },
+    {
+      "id": "sma",
+      "school": "SMA Negeri 10 Kota Jambi",
+      "degree": "Sekolah Menengah Atas",
+      "period": "2022 - 2025",
+      "location": "Kota Jambi",
+      "logo": "",
+      "description": "Menyelesaikan pendidikan menengah atas di Kota Jambi dengan membangun fondasi logika pemrograman, eksplorasi teknologi web awal, serta aktif dalam kegiatan akademik dan pengembangan diri."
+    },
+    {
+      "id": "smp",
+      "school": "SMP Negeri 19 Kota Jambi",
+      "degree": "Sekolah Menengah Pertama",
+      "period": "2019 - 2022",
+      "location": "Kota Jambi",
+      "logo": "",
+      "description": "Menyelesaikan pendidikan menengah pertama di Kota Jambi dengan minat awal pada dunia komputer, desain digital, dan pemecahan masalah berbasis teknologi."
+    }
+  ],
+  "frameworks": [
+    {
+      "id": "html5",
+      "name": "HTML5",
+      "category": "FRONTEND",
+      "description": "Struktur halaman yang semantik dan aksesibel.",
+      "symbol": "html5",
+      "logo": ""
+    },
+    {
+      "id": "css3",
+      "name": "CSS3",
+      "category": "STYLING",
+      "description": "Layout, animasi, dan detail visual yang responsif.",
+      "symbol": "css3",
+      "logo": ""
+    },
+    {
+      "id": "tailwind",
+      "name": "Tailwind CSS",
+      "category": "CSS FRAMEWORK",
+      "description": "Styling cepat dan konsisten di semua ukuran layar.",
+      "symbol": "tailwind",
+      "logo": ""
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "category": "TYPED JAVASCRIPT",
+      "description": "Kode yang lebih aman dan mudah dirawat.",
+      "symbol": "typescript",
+      "logo": ""
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "category": "LANGUAGE",
+      "description": "Logika interaktif di setiap proyek web saya.",
+      "symbol": "javascript",
+      "logo": ""
+    },
+    {
+      "id": "vite",
+      "name": "Vite",
+      "category": "BUILD TOOL",
+      "description": "Dev server kilat dan build produksi yang ringan.",
+      "symbol": "vite",
+      "logo": ""
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "category": "UI LIBRARY",
+      "description": "Antarmuka berbasis komponen yang reusable.",
+      "symbol": "react",
+      "logo": ""
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "category": "BACKEND & DATABASE",
+      "description": "Database, auth, dan realtime untuk aplikasi full-stack.",
+      "symbol": "supabase",
+      "logo": ""
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL / MariaDB",
+      "category": "DATABASE",
+      "description": "Basis data relasional, dikelola dengan Laragon & HeidiSQL.",
+      "symbol": "mysql",
+      "logo": ""
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "category": "SERVER RUNTIME",
+      "description": "JavaScript di sisi server untuk API dan tooling.",
+      "symbol": "nodejs",
+      "logo": ""
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "category": "VERSION CONTROL",
+      "description": "Riwayat kode yang rapi dan aman.",
+      "symbol": "git",
+      "logo": ""
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "category": "COLLABORATION",
+      "description": "Repositori, kolaborasi, dan portofolio kode.",
+      "symbol": "github",
+      "logo": ""
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "category": "DEPLOYMENT",
+      "description": "Deploy aplikasi web dalam hitungan detik.",
+      "symbol": "vercel",
+      "logo": ""
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "category": "DEPLOYMENT",
+      "description": "Hosting statis dan continuous deployment.",
+      "symbol": "netlify",
+      "logo": ""
+    },
+    {
+      "id": "bizagi",
+      "name": "Bizagi Modeler",
+      "category": "BPMN MODELING",
+      "description": "Memodelkan proses bisnis dengan notasi BPMN.",
+      "symbol": "bizagi",
+      "logo": ""
+    },
+    {
+      "id": "colab",
+      "name": "Google Colab",
+      "category": "PYTHON",
+      "description": "Notebook Python untuk eksplorasi data.",
+      "symbol": "colab",
+      "logo": ""
+    },
+    {
+      "id": "figma",
+      "name": "Figma / Canva",
+      "category": "DESIGN",
+      "description": "Wireframe, mockup, dan aset visual.",
+      "symbol": "figma",
+      "logo": ""
+    }
+  ],
+  "skills": [
+    {
+      "id": "frontend",
+      "title": "Frontend & Styling",
+      "description": "Antarmuka yang interaktif, cepat, dan responsif di semua perangkat.",
+      "tools": [
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "TypeScript",
+        "JavaScript",
+        "Vite",
+        "React"
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend & Database",
+      "description": "Data, autentikasi, dan logika server untuk aplikasi yang benar-benar dipakai.",
+      "tools": [
+        "Supabase",
+        "MySQL / MariaDB",
+        "Laragon",
+        "HeidiSQL",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "ops",
+      "title": "Deployment & Modeling",
+      "description": "Dari version control sampai deploy, plus pemodelan proses bisnis dan analisis data.",
+      "tools": [
+        "Git",
+        "GitHub",
+        "Vercel",
+        "Netlify",
+        "Bizagi (BPMN)",
+        "Google Colab",
+        "Figma / Canva"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "terrapin",
+      "slug": "terrapin",
+      "title": "TerraPin",
+      "category": "Full-Stack Web App / Peta Laporan Lingkungan",
+      "year": "2026",
+      "summary": "Peta laporan lingkungan untuk kampus Unsri Indralaya & Timbangan.",
+      "description": "Platform pelaporan lingkungan berbasis peta untuk kampus Universitas Sriwijaya di Indralaya dan Timbangan. Warga kampus dapat membuat laporan, menelusuri titik masalah melalui peta interaktif, memfilter kategori dan status laporan, serta memantau tindak lanjut secara transparan.",
+      "challenge": "",
+      "image": "/images/project-terrapin.png",
+      "gallery": [],
+      "tools": [
+        "React",
+        "TypeScript",
+        "Leaflet",
+        "Supabase",
+        "Vercel"
+      ],
+      "url": "https://terrapin-env.vercel.app/",
+      "featured": true
+    },
+    {
+      "id": "sebingkai",
+      "slug": "sebingkai",
+      "title": "Sebingkai",
+      "category": "Full-Stack Web App / Real-Time Photobooth",
+      "year": "2025",
+      "summary": "Virtual photobooth real-time: \"Beda kota, tetap sebingkai\".",
+      "description": "Platform virtual photobooth berbasis web (\"Beda kota, tetap sebingkai\") yang dirancang untuk pengguna jarak jauh maupun berkumpul bersama dengan pemrosesan 100% privat di sisi klien. Mendukung sesi Solo, Duo, dan Squad secara real-time via WebRTC dan Supabase, dilengkapi Studio kustomisasi template/strip foto serta Arena mini-game interaktif berbasis deteksi wajah langsung dari browser.",
+      "challenge": "",
+      "image": "/images/project-sebingkai.png",
+      "gallery": [],
+      "tools": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "WebRTC",
+        "Supabase",
+        "HTML5 Canvas"
+      ],
+      "url": "https://sebingkai-booth.vercel.app/",
+      "featured": true
+    },
+    {
+      "id": "pisangklik",
+      "slug": "pisangklik",
+      "title": "Pisang Klik",
+      "category": "E-Commerce & Interactive Web App",
+      "year": "2025",
+      "summary": "Banana nugget \"Crispy Outside, Melty Inside\" dengan Studio Racik & AI assistant.",
+      "description": "Website komersial untuk produk kuliner banana nugget (\"Crispy Outside, Melty Inside\") dengan pengalaman interaktif modern. Dilengkapi fitur Studio Racik (simulasi racik saus dan topping), penampil produk 3D interaktif, sistem pemesanan langsung via WhatsApp dengan pilihan pembayaran QRIS, COD, dan SeaBank untuk area Indralaya, serta asisten virtual berbasis AI (Kliko AI Assistant).",
+      "challenge": "",
+      "image": "/images/project-pisangklik.png",
+      "gallery": [],
+      "tools": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Three.js / 3D Model Viewer",
+        "Gemini API",
+        "Netlify"
+      ],
+      "url": "https://pisangklik.netlify.app/",
+      "featured": true
+    },
+    {
+      "id": "ethwash",
+      "slug": "ethwash",
+      "title": "Ethwash Laundry",
+      "category": "Service Web App & Booking System",
+      "year": "2025",
+      "summary": "\"Cuci Beres. Tanpa Stres\" — laundry modern untuk Palembang & Indralaya.",
+      "description": "Platform layanan laundry modern untuk mahasiswa kos dan keluarga di area Palembang & Indralaya (\"Cuci Beres. Tanpa Stres\"). Menghadirkan fitur pelacakan status mesin secara visual, kalkulator estimasi biaya otomatis, layanan antar-jemput gratis, serta integrasi pemesanan langsung ke WhatsApp admin dengan opsi pembayaran QRIS dan COD.",
+      "challenge": "",
+      "image": "/images/project-ethwash.png",
+      "gallery": [],
+      "tools": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Vercel"
+      ],
+      "url": "https://ethwash-laundry.vercel.app/",
+      "featured": true
+    },
+    {
+      "id": "lokanikah",
+      "slug": "lokanikah",
+      "title": "LokaNikah",
+      "category": "Web Platform / Wedding Organizer",
+      "year": "2025",
+      "summary": "\"Wujudkan Hari Sakral Anda\" — wedding organizer dalam satu halaman.",
+      "description": "Platform web wedding organizer (\"Wujudkan Hari Sakral Anda\") yang membantu calon pengantin merencanakan acara pernikahan dalam satu halaman terpadu. Mencakup katalog layanan vendor unggulan (katering, tata rias, dokumentasi), pengelolaan paket, timeline persiapan, serta perencanaan budget pernikahan.",
+      "challenge": "",
+      "image": "/images/project-lokanikah.png",
+      "gallery": [],
+      "tools": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Vercel"
+      ],
+      "url": "https://loka-nikah.vercel.app/",
+      "featured": true
+    }
+  ],
+  "settings": {
+    "languageMode": false,
+    "language": "id"
+  }
+}
