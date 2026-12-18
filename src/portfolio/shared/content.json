@@ -331,6 +331,21 @@
       "featured": true
     },
     {
+      "id": "tuntas",
+      "slug": "tuntas",
+      "title": "Tuntas",
+      "category": "Full-Stack Web App / Task Manager",
+      "year": "2026",
+      "summary": "To-do list full-stack dengan fokus \"Satu Hal Utama\" dan asisten Gemini.",
+      "description": "Aplikasi manajemen tugas full-stack untuk mengelola pekerjaan harian secara terstruktur dengan fitur fokus \"Satu Hal Utama\", Quick Add berbasis token (#kuliah, !tinggi, besok), filter dan pengurutan tugas, autentikasi multi-akun berbasis Supabase (dengan Row Level Security), mode terang/gelap, serta chatbot Tuntas Asisten bertenaga Gemini API dengan rotasi multi-API key.",
+      "challenge": "",
+      "image": "/images/project-tuntas.png",
+      "gallery": [],
+      "tools": ["React", "Vite", "Tailwind CSS", "Express.js", "Supabase", "Gemini API"],
+      "url": "https://tuntas-list.vercel.app/",
+      "featured": true
+    },
+    {
       "id": "sebingkai",
       "slug": "sebingkai",
       "title": "Sebingkai",

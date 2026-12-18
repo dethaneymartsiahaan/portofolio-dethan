@@ -20,4 +20,15 @@ describe("Portfolio downloads and projects", () => {
     expect(fs.existsSync(imgFile)).toBe(true);
     expect(fs.statSync(imgFile).size).toBeGreaterThan(100);
   });
+
+  it("includes the Tuntas project with the supplied live site and local image", () => {
+    const project = content.projects.find((item) => item.id === "tuntas");
+    const imgFile = path.resolve(process.cwd(), "public", project?.image.replace(/^\//, "") || "");
+
+    expect(project?.title).toBe("Tuntas");
+    expect(project?.url).toBe("https://tuntas-list.vercel.app/");
+    expect(project?.image).toBe("/images/project-tuntas.png");
+    expect(fs.existsSync(imgFile)).toBe(true);
+    expect(fs.statSync(imgFile).size).toBeGreaterThan(100);
+  });
 });
