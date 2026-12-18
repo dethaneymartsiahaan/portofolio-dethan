@@ -1,6 +1,6 @@
-import type { CSSProperties } from 'react';
-import type { IdentityCardContent, Profile } from '../types';
-import MorphPortrait from './MorphPortrait';
+import type { CSSProperties } from "react";
+import type { IdentityCardContent, Profile } from "../types";
+import MorphPortrait from "./MorphPortrait";
 
 export default function IdentityBadge({
   profile,
@@ -17,7 +17,7 @@ export default function IdentityBadge({
     <div
       className="identity-badge"
       style={
-        { '--card-accent': card.accentColor, '--card-paper': card.paperColor } as CSSProperties
+        { "--card-accent": card.accentColor, "--card-paper": card.paperColor } as CSSProperties
       }
     >
       <div className="badge-punch" />

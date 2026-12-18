@@ -1,15 +1,15 @@
-import { useEffect, useRef, useState } from 'react';
-import { ArrowUpRight, Download, Menu, Moon, Sun, X } from 'lucide-react';
-import gsap from 'gsap';
-import type { Navigate, Profile } from '../types';
-import LanguageSwitcher from './LanguageSwitcher';
-import { reducedMotion } from './Motion';
+import { useEffect, useRef, useState } from "react";
+import { ArrowUpRight, Download, Menu, Moon, Sun, X } from "lucide-react";
+import gsap from "gsap";
+import type { Navigate, Profile } from "../types";
+import LanguageSwitcher from "./LanguageSwitcher";
+import { reducedMotion } from "./Motion";
 
 const links = [
-  { id: 'home', label: 'Home' },
-  { id: 'about', label: 'About' },
-  { id: 'projects', label: 'Projects' },
-  { id: 'contact', label: 'Contact' },
+  { id: "home", label: "Home" },
+  { id: "about", label: "About" },
+  { id: "projects", label: "Projects" },
+  { id: "contact", label: "Contact" },
 ];
 
 export default function Header({
@@ -27,17 +27,17 @@ export default function Header({
   isHome: boolean;
   navigate: Navigate;
 }) {
-  const [active, setActive] = useState('home');
+  const [active, setActive] = useState("home");
   const [open, setOpen] = useState(false);
   const [light, setLight] = useState(false);
   const menuRef = useRef<HTMLDialogElement>(null);
   const navigationLinks = links.map((link) => ({
     ...link,
-    label: copy[`nav${(link.id[0] ?? '').toUpperCase()}${link.id.slice(1)}`] || link.label,
+    label: copy[`nav${(link.id[0] ?? "").toUpperCase()}${link.id.slice(1)}`] || link.label,
   }));
   useEffect(() => {
     if (!isHome) {
-      setActive('');
+      setActive("");
       return;
     }
     const observer = new IntersectionObserver(
@@ -46,7 +46,7 @@ export default function Header({
           if (entry.isIntersecting) setActive(entry.target.id);
         });
       },
-      { rootMargin: '-15% 0px -55% 0px' },
+      { rootMargin: "-15% 0px -55% 0px" },
     );
     links.forEach((link) => {
       const section = document.getElementById(link.id);
@@ -55,21 +55,21 @@ export default function Header({
     return () => observer.disconnect();
   }, [isHome]);
   useEffect(() => {
-    document.documentElement.dataset.theme = light ? 'light' : 'dark';
+    document.documentElement.dataset.theme = light ? "light" : "dark";
     return () => {
-      document.documentElement.dataset.theme = 'dark';
+      document.documentElement.dataset.theme = "dark";
     };
   }, [light]);
   useEffect(() => {
     if (open) {
       menuRef.current?.showModal();
       const before = document.documentElement.style.overflow;
-      document.documentElement.style.overflow = 'hidden';
+      document.documentElement.style.overflow = "hidden";
       if (!reducedMotion())
         gsap.fromTo(
-          '.mobile-menu-link',
+          ".mobile-menu-link",
           { y: 40, opacity: 0 },
-          { y: 0, opacity: 1, stagger: 0.065, duration: 0.6, ease: 'power3.out' },
+          { y: 0, opacity: 1, stagger: 0.065, duration: 0.6, ease: "power3.out" },
         );
       return () => {
         document.documentElement.style.overflow = before;
@@ -96,7 +96,7 @@ export default function Header({
           onClick={(event) => {
             if (!isHome) {
               event.preventDefault();
-              navigate('/');
+              navigate("/");
             }
           }}
         >
@@ -107,7 +107,7 @@ export default function Header({
           {navigationLinks.map((link) => (
             <a
               key={link.id}
-              className={`nav-link ${active === link.id ? 'active' : ''}`}
+              className={`nav-link ${active === link.id ? "active" : ""}`}
               href={href(link.id)}
               onClick={(event) => follow(event, link.id)}
             >
@@ -130,21 +130,22 @@ export default function Header({
             type="button"
             className="theme-button"
             onClick={() => setLight((value) => !value)}
-            aria-label={light ? 'Gunakan tema gelap' : 'Gunakan tema terang'}
-            title={light ? 'Dark mode' : 'Light mode'}
+            aria-label={light ? "Gunakan tema gelap" : "Gunakan tema terang"}
+            title={light ? "Dark mode" : "Light mode"}
           >
             {light ? <Moon size={16} /> : <Sun size={16} />}
           </button>
           {language && onLanguage && <LanguageSwitcher current={language} onSelect={onLanguage} />}
         </nav>
         <a
-          href={href('contact')}
+          href={href("contact")}
           className="header-contact"
-          onClick={(event) => follow(event, 'contact')}
+          onClick={(event) => follow(event, "contact")}
         >
           {copy.heroContact} <ArrowUpRight size={16} />
         </a>
         <button
+          type="button"
           className="mobile-menu-toggle icon-button"
           aria-label="Buka menu navigasi"
           aria-expanded={open}
@@ -168,6 +169,7 @@ export default function Header({
             <span>.</span>
           </a>
           <button
+            type="button"
             className="icon-button"
             aria-label="Tutup navigasi"
             onClick={() => setOpen(false)}
@@ -205,9 +207,9 @@ export default function Header({
         {language && onLanguage && (
           <LanguageSwitcher current={language} onSelect={onLanguage} variant="mobile" />
         )}
-        <button className="text-button" onClick={() => setLight((value) => !value)}>
-          {light ? <Moon size={17} /> : <Sun size={17} />}{' '}
-          {light ? 'Switch to dark' : 'Switch to light'}
+        <button type="button" className="text-button" onClick={() => setLight((value) => !value)}>
+          {light ? <Moon size={17} /> : <Sun size={17} />}{" "}
+          {light ? "Switch to dark" : "Switch to light"}
         </button>
       </dialog>
     </>

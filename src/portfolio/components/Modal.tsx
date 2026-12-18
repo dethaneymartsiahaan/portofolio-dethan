@@ -1,12 +1,12 @@
-import { useEffect, useRef, type ReactNode } from 'react';
-import { createPortal } from 'react-dom';
-import { X } from 'lucide-react';
+import { useEffect, useRef, type ReactNode } from "react";
+import { createPortal } from "react-dom";
+import { X } from "lucide-react";
 
 export default function Modal({
   children,
   onClose,
   title,
-  className = '',
+  className = "",
 }: {
   children: ReactNode;
   onClose: () => void;
@@ -17,7 +17,7 @@ export default function Modal({
   useEffect(() => {
     ref.current?.showModal();
     const before = document.documentElement.style.overflow;
-    document.documentElement.style.overflow = 'hidden';
+    document.documentElement.style.overflow = "hidden";
     return () => {
       document.documentElement.style.overflow = before;
     };
@@ -27,6 +27,8 @@ export default function Modal({
       ref={ref}
       className={`modal ${className}`}
       aria-label={title}
+      aria-modal="true"
+      aria-labelledby="modal-title"
       onCancel={(event) => {
         event.preventDefault();
         onClose();

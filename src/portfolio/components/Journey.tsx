@@ -1,8 +1,8 @@
-import { useState } from 'react';
-import { ArrowUpRight, Check, GraduationCap, MapPin } from 'lucide-react';
-import { RevealLines } from './Motion';
-import TechnologyIcon from './TechnologyIcon';
-import type { Content } from '../types';
+import { useState } from "react";
+import { ArrowUpRight, Check, GraduationCap, MapPin } from "lucide-react";
+import { RevealLines } from "./Motion";
+import TechnologyIcon from "./TechnologyIcon";
+import type { Content } from "../types";
 
 export function EducationSection({ content }: { content: Content }) {
   if (!content.education.length) return null;
@@ -72,7 +72,7 @@ export function EducationSection({ content }: { content: Content }) {
 }
 
 export function FrameworksSection({ content }: { content: Content }) {
-  const [selected, setSelected] = useState(content.frameworks[0]?.id || '');
+  const [selected, setSelected] = useState(content.frameworks[0]?.id || "");
   const active = content.frameworks.find((item) => item.id === selected) || content.frameworks[0];
   if (!active) return null;
   return (
@@ -89,7 +89,7 @@ export function FrameworksSection({ content }: { content: Content }) {
         <div className="frameworks-grid" role="group" aria-label="Framework dan teknologi">
           {content.frameworks.map((item) => (
             <button
-              className={`framework-item ${item.id === active.id ? 'active' : ''}`}
+              className={`framework-item ${item.id === active.id ? "active" : ""}`}
               key={item.id}
               type="button"
               aria-pressed={item.id === active.id}
@@ -109,8 +109,8 @@ export function FrameworksSection({ content }: { content: Content }) {
           <span className="framework-detail-label">{active.name}</span>
           <p key={active.id}>{active.description}</p>
           <span className="framework-detail-index">
-            {String(content.frameworks.indexOf(active) + 1).padStart(2, '0')} /{' '}
-            {String(content.frameworks.length).padStart(2, '0')}
+            {String(content.frameworks.indexOf(active) + 1).padStart(2, "0")} /{" "}
+            {String(content.frameworks.length).padStart(2, "0")}
           </span>
         </div>
       </div>

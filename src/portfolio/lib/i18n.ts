@@ -1,13 +1,13 @@
-import languageData from '../shared/languages.json';
+import languageData from "../shared/languages.json";
 
 export type LanguageEntry = { code: string; name: string; native: string };
-export const DEFAULT_LANGUAGE = 'id';
-const STORAGE_KEY = 'portfolio.lang';
-const RTL = new Set(['ar', 'iw', 'fa', 'ur', 'ps', 'sd', 'ug', 'ckb', 'dv', 'yi']);
+export const DEFAULT_LANGUAGE = "id";
+const STORAGE_KEY = "portfolio.lang";
+const RTL = new Set(["ar", "iw", "fa", "ur", "ps", "sd", "ug", "ckb", "dv", "yi"]);
 
 function nativeName(code: string, fallback: string) {
   try {
-    const value = new Intl.DisplayNames([code], { type: 'language' }).of(code);
+    const value = new Intl.DisplayNames([code], { type: "language" }).of(code);
     return value && value !== code ? value : fallback;
   } catch {
     return fallback;
@@ -27,9 +27,9 @@ export const languageName = (code: string) =>
 
 export function storedLanguage(): string {
   try {
-    return localStorage.getItem(STORAGE_KEY) || '';
+    return localStorage.getItem(STORAGE_KEY) || "";
   } catch {
-    return '';
+    return "";
   }
 }
 export function storeLanguage(code: string) {
@@ -71,7 +71,7 @@ function patchDom() {
 
 function readCookie() {
   const match = document.cookie.match(/(?:^|; )googtrans=([^;]*)/);
-  return match ? decodeURIComponent(match[1] ?? '') : '';
+  return match ? decodeURIComponent(match[1] ?? "") : "";
 }
 function writeCookie(value: string) {
   const base = `googtrans=${value}; path=/`;
@@ -88,21 +88,20 @@ function loadTranslator() {
   scriptLoaded = true;
   patchDom();
   const w = window as GoogleWindow;
-  if (!document.getElementById('google_translate_element')) {
-    const holder = document.createElement('div');
-    holder.id = 'google_translate_element';
-    holder.setAttribute('aria-hidden', 'true');
+  if (!document.getElementById("google_translate_element")) {
+    const holder = document.createElement("div");
+    holder.id = "google_translate_element";
+    holder.setAttribute("aria-hidden", "true");
     document.body.appendChild(holder);
   }
   w.__portfolioTranslateInit = () => {
     new w.google!.translate.TranslateElement(
-      { pageLanguage: 'auto', autoDisplay: false },
-      'google_translate_element',
+      { pageLanguage: "auto", autoDisplay: false },
+      "google_translate_element",
     );
   };
-  const script = document.createElement('script');
-  script.src =
-    'https://translate.google.com/translate_a/element.js?cb=__portfolioTranslateInit';
+  const script = document.createElement("script");
+  script.src = "https://translate.google.com/translate_a/element.js?cb=__portfolioTranslateInit";
   script.async = true;
   document.head.appendChild(script);
 }
@@ -110,10 +109,10 @@ function loadTranslator() {
 /** Applies the language to the public site. Reloads only to undo an applied translation. */
 export function applyLanguage(code: string) {
   const html = document.documentElement;
-  html.lang = code === 'iw' ? 'he' : code;
-  html.dir = RTL.has(code) ? 'rtl' : 'ltr';
-  const wanted = code === DEFAULT_LANGUAGE ? '' : `/auto/${code}`;
-  if (readCookie() === wanted && (wanted === '' || scriptLoaded)) return;
+  html.lang = code === "iw" ? "he" : code;
+  html.dir = RTL.has(code) ? "rtl" : "ltr";
+  const wanted = code === DEFAULT_LANGUAGE ? "" : `/auto/${code}`;
+  if (readCookie() === wanted && (wanted === "" || scriptLoaded)) return;
   writeCookie(wanted);
   if (scriptLoaded) {
     window.location.reload();

@@ -1,8 +1,8 @@
-import { useState } from 'react';
-import { ArrowUp, ArrowUpRight, Download } from 'lucide-react';
-import Signature from './Signature';
-import { Github, Instagram, Linkedin } from './BrandIcons';
-import type { Content, Navigate } from '../types';
+import { useState } from "react";
+import { ArrowUp, ArrowUpRight, Download } from "lucide-react";
+import Signature from "./Signature";
+import { Github, Instagram, Linkedin } from "./BrandIcons";
+import type { Content, Navigate } from "../types";
 
 export default function Footer({ content, navigate }: { content: Content; navigate: Navigate }) {
   const { profile, pages } = content;
@@ -14,9 +14,9 @@ export default function Footer({ content, navigate }: { content: Content; naviga
           <p>{pages.footerNote}</p>
           <div className="footer-social">
             {[
-              { name: 'Instagram', url: profile.instagram, icon: Instagram },
-              { name: 'GitHub', url: profile.github, icon: Github },
-              { name: 'LinkedIn', url: profile.linkedin, icon: Linkedin },
+              { name: "Instagram", url: profile.instagram, icon: Instagram },
+              { name: "GitHub", url: profile.github, icon: Github },
+              { name: "LinkedIn", url: profile.linkedin, icon: Linkedin },
             ]
               .filter((item) => !!item.url)
               .map(({ name, url, icon: Icon }) => (
@@ -43,14 +43,15 @@ export default function Footer({ content, navigate }: { content: Content; naviga
             </a>
           </div>
           <button
+            type="button"
             className="back-to-top"
             aria-label="Kembali ke atas"
             onClick={() =>
               window.scrollTo({
                 top: 0,
-                behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches
-                  ? 'instant'
-                  : 'smooth',
+                behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+                  ? "instant"
+                  : "smooth",
               })
             }
           >
@@ -58,7 +59,7 @@ export default function Footer({ content, navigate }: { content: Content; naviga
           </button>
         </div>
         <div
-          className={`footer-wordmark-wrap${signing ? ' is-signing' : ''}`}
+          className={`footer-wordmark-wrap${signing ? " is-signing" : ""}`}
           onMouseMove={() => !signing && setSigning(true)}
           onMouseLeave={() => setSigning(false)}
         >
@@ -66,7 +67,7 @@ export default function Footer({ content, navigate }: { content: Content; naviga
             href="/"
             onClick={(event) => {
               event.preventDefault();
-              navigate('/');
+              navigate("/");
             }}
             className="footer-wordmark"
             aria-label="Home"

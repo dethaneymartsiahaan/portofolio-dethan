@@ -1,18 +1,18 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { Check, Globe, Search } from 'lucide-react';
-import { getLanguages, languageName, storeLanguage } from '../lib/i18n';
+import { useEffect, useMemo, useRef, useState } from "react";
+import { Check, Globe, Search } from "lucide-react";
+import { getLanguages, languageName, storeLanguage } from "../lib/i18n";
 
 export default function LanguageSwitcher({
   current,
   onSelect,
-  variant = 'desktop',
+  variant = "desktop",
 }: {
   current: string;
   onSelect: (code: string) => void;
-  variant?: 'desktop' | 'mobile';
+  variant?: "desktop" | "mobile";
 }) {
   const [open, setOpen] = useState(false);
-  const [query, setQuery] = useState('');
+  const [query, setQuery] = useState("");
   const root = useRef<HTMLDivElement>(null);
   const list = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -28,14 +28,14 @@ export default function LanguageSwitcher({
     if (!open) return;
     const close = (event: MouseEvent | KeyboardEvent) => {
       if (event instanceof KeyboardEvent) {
-        if (event.key === 'Escape') setOpen(false);
+        if (event.key === "Escape") setOpen(false);
       } else if (!root.current?.contains(event.target as Node)) setOpen(false);
     };
-    document.addEventListener('mousedown', close);
-    document.addEventListener('keydown', close);
+    document.addEventListener("mousedown", close);
+    document.addEventListener("keydown", close);
     return () => {
-      document.removeEventListener('mousedown', close);
-      document.removeEventListener('keydown', close);
+      document.removeEventListener("mousedown", close);
+      document.removeEventListener("keydown", close);
     };
   }, [open]);
   return (
@@ -49,7 +49,7 @@ export default function LanguageSwitcher({
         onClick={() => setOpen((value) => !value)}
       >
         <Globe size={15} />
-        <span>{(current.split('-')[0] ?? '').toUpperCase()}</span>
+        <span>{(current.split("-")[0] ?? "").toUpperCase()}</span>
       </button>
       {open && (
         <div className="lang-popover" data-lenis-prevent>
@@ -70,7 +70,7 @@ export default function LanguageSwitcher({
                   type="button"
                   role="option"
                   aria-selected={item.code === current}
-                  className={item.code === current ? 'selected' : ''}
+                  className={item.code === current ? "selected" : ""}
                   onClick={() => {
                     setOpen(false);
                     storeLanguage(item.code);

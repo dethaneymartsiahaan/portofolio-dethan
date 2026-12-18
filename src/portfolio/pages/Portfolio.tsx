@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type PointerEvent } from 'react';
+import { useEffect, useRef, useState, type PointerEvent } from "react";
 import {
   ArrowDown,
   ArrowDownRight,
@@ -12,24 +12,24 @@ import {
   Mouse,
   Plus,
   Sparkles,
-} from 'lucide-react';
-import gsap from 'gsap';
-import { Github, Instagram, Linkedin } from '../components/BrandIcons';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
+} from "lucide-react";
+import gsap from "gsap";
+import { Github, Instagram, Linkedin } from "../components/BrandIcons";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 import {
   Magnetic,
   ProjectCursor,
   reducedMotion,
   RevealLines,
   usePortfolioMotion,
-} from '../components/Motion';
-import Lanyard from '../components/InteractiveLanyard';
-import Footer from '../components/Footer';
-import MorphPortrait from '../components/MorphPortrait';
-import Signature from '../components/Signature';
-import { EducationSection, FrameworksSection } from '../components/Journey';
-import Modal from '../components/Modal';
-import type { Content, Navigate, Project } from '../types';
+} from "../components/Motion";
+import Lanyard from "../components/InteractiveLanyard";
+import Footer from "../components/Footer";
+import MorphPortrait from "../components/MorphPortrait";
+import Signature from "../components/Signature";
+import { EducationSection, FrameworksSection } from "../components/Journey";
+import Modal from "../components/Modal";
+import type { Content, Navigate, Project } from "../types";
 
 export function ProjectCard({
   project,
@@ -42,21 +42,21 @@ export function ProjectCard({
 }) {
   const ref = useRef<HTMLAnchorElement>(null);
   const tilt = (event: PointerEvent<HTMLAnchorElement>) => {
-    if (reducedMotion() || event.pointerType !== 'mouse' || !ref.current) return;
+    if (reducedMotion() || event.pointerType !== "mouse" || !ref.current) return;
     const box = ref.current.getBoundingClientRect();
     gsap.to(ref.current, {
       rotationY: (event.clientX - box.left - box.width / 2) / 160,
       rotationX: -(event.clientY - box.top - box.height / 2) / 180,
       transformPerspective: 1200,
       duration: 0.7,
-      ease: 'power3.out',
-      overwrite: 'auto',
+      ease: "power3.out",
+      overwrite: "auto",
     });
   };
   return (
     <a
       ref={ref}
-      href={project.url || '#projects'}
+      href={project.url || "#projects"}
       className="project-card"
       data-project-cursor
       onClick={(event) => {
@@ -65,7 +65,7 @@ export function ProjectCard({
       }}
       onPointerMove={tilt}
       onPointerLeave={() =>
-        gsap.to(ref.current, { rotationX: 0, rotationY: 0, duration: 0.8, ease: 'power3.out' })
+        gsap.to(ref.current, { rotationX: 0, rotationY: 0, duration: 0.8, ease: "power3.out" })
       }
       style={{ animationDelay: `${index * 65}ms` }}
     >
@@ -98,10 +98,16 @@ export function ProjectCard({
 function ProjectModal({ project, onClose }: { project: Project; onClose: () => void }) {
   return (
     <Modal title={project.title} onClose={onClose} className="project-modal">
-      <img className="project-modal-image" src={project.image} alt={`Preview ${project.title}`} width="1100" height="760" />
+      <img
+        className="project-modal-image"
+        src={project.image}
+        alt={`Preview ${project.title}`}
+        width="1100"
+        height="760"
+      />
       <div className="project-modal-body">
         <span className="eyebrow">{project.category}</span>
-        <h2>{project.title}</h2>
+        <h2 id="modal-title">{project.title}</h2>
         <h3 className="project-modal-label">Overview</h3>
         <p>{project.description}</p>
         <h3 className="project-modal-label">Tech stack</h3>
@@ -111,7 +117,12 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
           ))}
         </ul>
         {project.url && (
-          <a className="button primary" href={project.url} target="_blank" rel="noopener noreferrer">
+          <a
+            className="button primary"
+            href={project.url}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Live Demo <ArrowUpRight size={17} />
           </a>
         )}
@@ -136,14 +147,11 @@ function Projects({ content }: { content: Content }) {
           </span>
           <h2>
             {content.pages.projectsTitle}
-            <sup>({String(content.projects.length).padStart(2, '0')})</sup>
+            <sup>({String(content.projects.length).padStart(2, "0")})</sup>
           </h2>
           <p>{content.pages.projectsDescription}</p>
         </div>
-        <div
-          className="projects-grid"
-          id="projects-panel"
-        >
+        <div className="projects-grid" id="projects-panel">
           {filtered.length ? (
             filtered.map((project, index) => (
               <ProjectCard key={project.id} project={project} index={index} onOpen={setOpen} />
@@ -191,7 +199,7 @@ function Services({ content }: { content: Content }) {
             const Icon = icons[index % icons.length] ?? Code2;
             return (
               <article
-                className={`service-row ${expanded === skill.id ? 'expanded' : ''}`}
+                className={`service-row ${expanded === skill.id ? "expanded" : ""}`}
                 key={skill.id}
                 data-reveal
               >
@@ -219,7 +227,7 @@ function Services({ content }: { content: Content }) {
                 >
                   <div>
                     <p>{skill.description}</p>
-                    <div className="service-tools">{skill.tools.join('  /  ')}</div>
+                    <div className="service-tools">{skill.tools.join("  /  ")}</div>
                   </div>
                 </div>
               </article>
@@ -253,18 +261,44 @@ function Contact({ content }: { content: Content }) {
             <ArrowUpRight size={17} />
           </a>
           <div className="contact-availability" data-reveal>
-            <span className={`status-dot ${content.profile.available ? '' : 'unavailable'}`} />
+            <span className={`status-dot ${content.profile.available ? "" : "unavailable"}`} />
             {content.profile.available ? content.copy.contactAvailable : content.copy.contactBusy}
           </div>
         </div>
         <div className="contact-form-wrap contact-links" data-reveal>
           {[
-            { label: 'Email', handle: content.profile.email, url: `mailto:${content.profile.email}`, icon: Mail },
-            { label: 'GitHub', handle: 'dethaneymartsiahaan', url: content.profile.github, icon: Github },
-            { label: 'LinkedIn', handle: 'dethan-eymart-siahaan', url: content.profile.linkedin, icon: Linkedin },
-            { label: 'Instagram', handle: '@thanshn_', url: content.profile.instagram, icon: Instagram },
+            {
+              label: "Email",
+              handle: content.profile.email,
+              url: `mailto:${content.profile.email}`,
+              icon: Mail,
+            },
+            {
+              label: "GitHub",
+              handle: "dethaneymartsiahaan",
+              url: content.profile.github,
+              icon: Github,
+            },
+            {
+              label: "LinkedIn",
+              handle: "dethan-eymart-siahaan",
+              url: content.profile.linkedin,
+              icon: Linkedin,
+            },
+            {
+              label: "Instagram",
+              handle: "@thanshn_",
+              url: content.profile.instagram,
+              icon: Instagram,
+            },
           ].map(({ label, handle, url, icon: Icon }) => (
-            <a key={label} className="contact-link-row" href={url} target={url.startsWith('mailto') ? undefined : '_blank'} rel="noopener noreferrer">
+            <a
+              key={label}
+              className="contact-link-row"
+              href={url}
+              target={url.startsWith("mailto") ? undefined : "_blank"}
+              rel="noopener noreferrer"
+            >
               <Icon size={20} />
               <span className="contact-link-text">
                 <strong>{label}</strong>
@@ -296,7 +330,7 @@ export default function Portfolio({
       <div className="scroll-progress" aria-hidden="true">
         <span data-scroll-progress />
       </div>
-      <ProjectCursor label={content.copy.projectView ?? 'VIEW PROJECT'} />
+      <ProjectCursor label={content.copy.projectView ?? "VIEW PROJECT"} />
       <main>
         <section className="hero" id="home">
           <div className="hero-stars" aria-hidden="true" />
@@ -311,7 +345,7 @@ export default function Portfolio({
               <h1>
                 <span className="hero-line hero-greeting">
                   <span>
-                    {pages.heroGreeting}{' '}
+                    {pages.heroGreeting}{" "}
                     <strong>
                       {profile.firstName}
                       <span className="hero-name-dot">.</span>

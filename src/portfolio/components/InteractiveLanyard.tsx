@@ -1,9 +1,9 @@
-import { useEffect, useId, useRef, type PointerEvent } from 'react';
-import gsap from 'gsap';
-import { RotateCcw } from 'lucide-react';
-import { reducedMotion } from './Motion';
-import IdentityBadge from './IdentityBadge';
-import type { IdentityCardContent, Profile } from '../types';
+import { useEffect, useId, useRef, type PointerEvent } from "react";
+import gsap from "gsap";
+import { RotateCcw } from "lucide-react";
+import { reducedMotion } from "./Motion";
+import IdentityBadge from "./IdentityBadge";
+import type { IdentityCardContent, Profile } from "../types";
 
 const clamp = (value: number, min: number, max: number) => Math.max(min, Math.min(max, value));
 
@@ -20,7 +20,7 @@ export default function InteractiveLanyard({
   const attachment = useRef<HTMLSpanElement>(null);
   const svg = useRef<SVGSVGElement>(null);
   const paths = useRef<(SVGPathElement | null)[]>([]);
-  const pathId = `lanyard-${useId().replace(/:/g, '')}`;
+  const pathId = `lanyard-${useId().replace(/:/g, "")}`;
   const motion = useRef({ x: 0, y: 0, vx: 0, vy: 0, visible: true, spring: false, maxScroll: 0 });
   const drag = useRef<{
     startX: number;
@@ -43,12 +43,13 @@ export default function InteractiveLanyard({
     const node = position.current;
     const canvas = svg.current;
     const marker = attachment.current;
+    const tiltNode = tilt.current;
     if (!node || !canvas || !marker) return;
-    const hero = stage.current?.closest<HTMLElement>('.hero');
+    const hero = stage.current?.closest<HTMLElement>(".hero");
     const state = motion.current;
-    const setX = gsap.quickSetter(node, 'x', 'px');
-    const setY = gsap.quickSetter(node, 'y', 'px');
-    const setRotation = gsap.quickSetter(node, 'rotation', 'deg');
+    const setX = gsap.quickSetter(node, "x", "px");
+    const setY = gsap.quickSetter(node, "y", "px");
+    const setRotation = gsap.quickSetter(node, "rotation", "deg");
     const draw = () => {
       const matrix = canvas.getScreenCTM();
       if (!matrix) return;
@@ -61,7 +62,7 @@ export default function InteractiveLanyard({
       const midX = 318 + (end.x - 318) * 0.45 - 72 * slack;
       const midY = Math.max(50, (end.y + 35) * 0.49);
       const d = `M 318 -45 C 312 40 ${midX - 30 * slack} ${midY - 65 * slack} ${midX} ${midY} C ${midX + 25 * slack} ${midY + 75 * slack} ${end.x + 12 * slack} ${end.y - 50} ${end.x} ${end.y}`;
-      paths.current.forEach((path) => path?.setAttribute('d', d));
+      paths.current.forEach((path) => path?.setAttribute("d", d));
       canvas.dataset.endX = String(end.x);
       canvas.dataset.endY = String(end.y);
       node.dataset.offsetY = String(state.y);
@@ -71,12 +72,12 @@ export default function InteractiveLanyard({
       if (!drag.current && !state.spring && Math.abs(state.x) + Math.abs(state.y) < 1) return;
       drag.current = null;
       state.spring = true;
-      node.dataset.dragging = 'false';
-      gsap.to(tilt.current, {
+      node.dataset.dragging = "false";
+      gsap.to(tiltNode, {
         rotationX: 0,
         rotationY: 0,
         duration: reducedMotion() ? 0 : 0.6,
-        overwrite: 'auto',
+        overwrite: "auto",
       });
       if (reducedMotion()) {
         state.x = state.y = state.vx = state.vy = 0;
@@ -85,7 +86,7 @@ export default function InteractiveLanyard({
         setY(0);
         setRotation(11);
         draw();
-        hero?.classList.remove('is-card-dragging');
+        hero?.classList.remove("is-card-dragging");
       }
     };
     resetRef.current = release;
@@ -129,7 +130,7 @@ export default function InteractiveLanyard({
         ) {
           state.x = state.y = state.vx = state.vy = 0;
           state.spring = false;
-          hero?.classList.remove('is-card-dragging');
+          hero?.classList.remove("is-card-dragging");
         }
       } else if (reducedMotion()) return;
       const idle = !drag.current && !state.spring && !reducedMotion();
@@ -146,33 +147,33 @@ export default function InteractiveLanyard({
       (entries) => {
         state.visible = !!entries[0]?.isIntersecting;
       },
-      { rootMargin: '100px' },
+      { rootMargin: "100px" },
     );
     if (stage.current) observer.observe(stage.current);
     const resize = () => draw();
-    window.addEventListener('resize', resize);
+    window.addEventListener("resize", resize);
     gsap.ticker.add(frame);
     setRotation(11);
     draw();
     return () => {
       gsap.ticker.remove(frame);
       observer.disconnect();
-      window.removeEventListener('resize', resize);
-      hero?.classList.remove('is-card-dragging');
-      gsap.killTweensOf(tilt.current);
+      window.removeEventListener("resize", resize);
+      hero?.classList.remove("is-card-dragging");
+      gsap.killTweensOf(tiltNode);
     };
   }, []);
 
   const down = (event: PointerEvent<HTMLDivElement>) => {
-    if (event.button !== 0 || (event.target as HTMLElement).closest('button, a')) return;
+    if (event.button !== 0 || (event.target as HTMLElement).closest("button, a")) return;
     event.preventDefault();
-    event.currentTarget.dataset.inputMode = 'pointer';
+    event.currentTarget.dataset.inputMode = "pointer";
     event.currentTarget.focus({ preventScroll: true });
     const point = localPoint(event.clientX, event.clientY);
     const matrix = svg.current?.getScreenCTM();
     const scale = matrix ? Math.hypot(matrix.a, matrix.b) : 1;
     const documentHeight = document.documentElement.scrollHeight;
-    const hero = stage.current?.closest<HTMLElement>('.hero');
+    const hero = stage.current?.closest<HTMLElement>(".hero");
     motion.current.maxScroll = documentHeight - innerHeight;
     drag.current = {
       startX: point.x - motion.current.x,
@@ -183,9 +184,9 @@ export default function InteractiveLanyard({
       maxY: Math.max(1000, (documentHeight + innerHeight - (hero?.offsetTop || 0)) / scale),
     };
     motion.current.spring = false;
-    hero?.classList.add('is-card-dragging');
-    if (position.current) position.current.dataset.dragging = 'true';
-    gsap.set(stage.current?.querySelector('.lanyard-reveal') || [], { clipPath: 'none' });
+    hero?.classList.add("is-card-dragging");
+    if (position.current) position.current.dataset.dragging = "true";
+    gsap.set(stage.current?.querySelector(".lanyard-reveal") || [], { clipPath: "none" });
     event.currentTarget.setPointerCapture(event.pointerId);
   };
   const move = (event: PointerEvent<HTMLDivElement>) => {
@@ -194,14 +195,14 @@ export default function InteractiveLanyard({
       drag.current.clientY = event.clientY;
       return;
     }
-    if (event.pointerType !== 'mouse' || reducedMotion()) return;
+    if (event.pointerType !== "mouse" || reducedMotion()) return;
     const bounds = event.currentTarget.getBoundingClientRect();
     gsap.to(tilt.current, {
       rotationY: (event.clientX - bounds.left - bounds.width / 2) / 43,
       rotationX: -(event.clientY - bounds.top - bounds.height / 2) / 55,
       duration: 0.7,
-      ease: 'power3.out',
-      overwrite: 'auto',
+      ease: "power3.out",
+      overwrite: "auto",
     });
   };
   return (
@@ -276,11 +277,11 @@ export default function InteractiveLanyard({
                     rotationX: 0,
                     rotationY: 0,
                     duration: 0.7,
-                    overwrite: 'auto',
+                    overwrite: "auto",
                   });
               }}
               onKeyDown={(event) => {
-                event.currentTarget.dataset.inputMode = 'keyboard';
+                event.currentTarget.dataset.inputMode = "keyboard";
                 if (event.target !== event.currentTarget) return;
                 const offsets: Record<string, [number, number]> = {
                   ArrowDown: [0, 80],
@@ -288,7 +289,7 @@ export default function InteractiveLanyard({
                   ArrowLeft: [-50, 0],
                   ArrowRight: [50, 0],
                 };
-                if (event.key === 'Home' || event.key === 'Escape') {
+                if (event.key === "Home" || event.key === "Escape") {
                   event.preventDefault();
                   resetRef.current();
                 }
@@ -297,8 +298,8 @@ export default function InteractiveLanyard({
                   motion.current.x += offsets[event.key]![0];
                   motion.current.y = clamp(motion.current.y + offsets[event.key]![1], -100, 900);
                   motion.current.spring = false;
-                  stage.current?.closest('.hero')?.classList.add('is-card-dragging');
-                  gsap.set(event.currentTarget.closest('.lanyard-reveal'), { clipPath: 'none' });
+                  stage.current?.closest(".hero")?.classList.add("is-card-dragging");
+                  gsap.set(event.currentTarget.closest(".lanyard-reveal"), { clipPath: "none" });
                 }
               }}
             >

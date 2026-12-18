@@ -1,16 +1,16 @@
-import { useRef, useState, type PointerEvent } from 'react';
-import { ScanFace } from 'lucide-react';
-import gsap from 'gsap';
-import Signature from './Signature';
-import { reducedMotion } from './Motion';
+import { useRef, useState, type PointerEvent } from "react";
+import { ScanFace } from "lucide-react";
+import gsap from "gsap";
+import Signature from "./Signature";
+import { reducedMotion } from "./Motion";
 
 export default function MorphPortrait({
   src,
   alternate,
   alt,
   signature,
-  signatureImage = '',
-  className = '',
+  signatureImage = "",
+  className = "",
   priority = false,
   parallax = false,
 }: {
@@ -31,22 +31,22 @@ export default function MorphPortrait({
     if (revealed.current === show) return;
     revealed.current = show;
     gsap.to(ref.current, {
-      '--morph-radius': show ? '150%' : '0%',
+      "--morph-radius": show ? "150%" : "0%",
       duration: reducedMotion() ? 0 : show ? 0.85 : 0.65,
-      ease: 'power3.inOut',
-      overwrite: 'auto',
+      ease: "power3.inOut",
+      overwrite: "auto",
     });
     ref.current.dataset.transformed = String(show);
   };
   const move = (event: PointerEvent<HTMLDivElement>) => {
-    if (event.pointerType !== 'mouse' || pinned || !ref.current) return;
+    if (event.pointerType !== "mouse" || pinned || !ref.current) return;
     const bounds = ref.current.getBoundingClientRect();
     ref.current.style.setProperty(
-      '--morph-x',
+      "--morph-x",
       `${((event.clientX - bounds.left) / bounds.width) * 100}%`,
     );
     ref.current.style.setProperty(
-      '--morph-y',
+      "--morph-y",
       `${((event.clientY - bounds.top) / bounds.height) * 100}%`,
     );
     reveal(true);
@@ -57,7 +57,7 @@ export default function MorphPortrait({
       className={`morph-portrait ${className}`}
       data-transformed="false"
       onPointerEnter={(event) => {
-        if (event.pointerType === 'mouse') reveal(true);
+        if (event.pointerType === "mouse") reveal(true);
       }}
       onPointerMove={move}
       onPointerLeave={() => {
@@ -71,8 +71,8 @@ export default function MorphPortrait({
         alt={alt}
         width="720"
         height="1080"
-        loading={priority ? 'eager' : 'lazy'}
-        fetchPriority={priority ? 'high' : 'auto'}
+        loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : "auto"}
         decoding="async"
         draggable="false"
       />
@@ -86,7 +86,7 @@ export default function MorphPortrait({
             aria-hidden="true"
             width="720"
             height="1080"
-            loading={priority ? 'eager' : 'lazy'}
+            loading={priority ? "eager" : "lazy"}
             decoding="async"
             draggable="false"
           />

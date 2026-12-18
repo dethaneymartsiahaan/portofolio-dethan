@@ -1,9 +1,9 @@
-@import '@fontsource-variable/manrope';
-@import '@fontsource-variable/space-grotesk';
-@import '@fontsource/barlow-condensed/700.css';
+@import "@fontsource-variable/manrope";
+@import "@fontsource-variable/space-grotesk";
+@import "@fontsource/barlow-condensed/700.css";
 
 :root {
-  font-family: 'Manrope Variable', sans-serif;
+  font-family: "Manrope Variable", sans-serif;
   color: #f2f4f8;
   background: #070b12;
   font-synthesis: none;
@@ -19,8 +19,8 @@
   --line: #ffffff12;
   --blue: #4d83ff;
   --blue-bright: #75a1ff;
-  --sans: 'Manrope Variable', sans-serif;
-  --display: 'Space Grotesk Variable', sans-serif;
+  --sans: "Manrope Variable", sans-serif;
+  --display: "Space Grotesk Variable", sans-serif;
 }
 * {
   box-sizing: border-box;
@@ -227,7 +227,7 @@ p {
   gap: 10px;
 }
 .animated-link::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: -5px;
   left: 0;
@@ -412,7 +412,10 @@ p {
   font-size: 11px;
   font-weight: 650;
   white-space: nowrap;
-  transition: background 0.25s, border-color 0.25s, transform 0.25s;
+  transition:
+    background 0.25s,
+    border-color 0.25s,
+    transform 0.25s;
 }
 .nav-cv:hover {
   background: #6596ff28;
@@ -539,7 +542,7 @@ p {
     radial-gradient(ellipse at 89% 78%, #11234352, transparent 38%), #070b12;
 }
 .hero::after {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   pointer-events: none;
@@ -551,7 +554,7 @@ p {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background-image: url('/images/stars.svg');
+  background-image: url("/images/stars.svg");
   background-position: center;
   background-size: cover;
   opacity: 0.55;
@@ -567,7 +570,7 @@ p {
   z-index: -1;
 }
 .hero-orbit::before {
-  content: '';
+  content: "";
   position: absolute;
   width: 630px;
   height: 630px;
@@ -781,7 +784,7 @@ p {
   color: #1e2b39;
 }
 .identity-badge::after {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   background: linear-gradient(115deg, #ffffff14, transparent 40%, #00000005);
@@ -831,7 +834,7 @@ p {
 }
 .badge-title {
   position: relative;
-  font-family: 'Barlow Condensed', sans-serif;
+  font-family: "Barlow Condensed", sans-serif;
   font-size: 69px;
   line-height: 0.83;
   font-weight: 700;
@@ -889,7 +892,7 @@ p {
   padding: 8px 8px 7px;
 }
 .badge-name > span:first-child {
-  font-family: 'Barlow Condensed', sans-serif;
+  font-family: "Barlow Condensed", sans-serif;
   letter-spacing: 0.2px;
   font-size: 20px;
   font-weight: 700;
@@ -2130,7 +2133,7 @@ p {
 .admin-field > label > span:first-child {
   font-weight: 550;
 }
-.admin-field input:not([type='checkbox']),
+.admin-field input:not([type="checkbox"]),
 .admin-field select,
 .admin-field textarea {
   display: block;
@@ -3050,7 +3053,7 @@ p {
   display: none;
 }
 
-html[data-theme='light'] {
+html[data-theme="light"] {
   --bg: #f1f3f5;
   --surface: #e8edf4;
   --text: #162237;
@@ -3063,53 +3066,53 @@ html[data-theme='light'] {
   background: var(--bg);
   color: var(--text);
 }
-html[data-theme='light'] .hero {
+html[data-theme="light"] .hero {
   background: radial-gradient(ellipse at 3% 25%, #dce6fc, transparent 47%), #f1f3f5;
 }
-html[data-theme='light'] .hero-stars {
+html[data-theme="light"] .hero-stars {
   opacity: 0.3;
 }
-html[data-theme='light'] .hero-greeting,
-html[data-theme='light'] .hero-last-line {
+html[data-theme="light"] .hero-greeting,
+html[data-theme="light"] .hero-last-line {
   color: #1e304b;
 }
-html[data-theme='light'] .header-contact {
+html[data-theme="light"] .header-contact {
   color: #304c74;
   border-color: #6d86ae4a;
 }
-html[data-theme='light'] .hero-copy {
+html[data-theme="light"] .hero-copy {
   color: #6b7e9d;
 }
-html[data-theme='light'] .project-card {
+html[data-theme="light"] .project-card {
   background: #f6f8fc;
   border-color: #879fc232;
 }
-html[data-theme='light'] .project-filters {
+html[data-theme="light"] .project-filters {
   background: #dce4f0;
 }
-html[data-theme='light'] .project-filters button {
+html[data-theme="light"] .project-filters button {
   color: #4d6992;
 }
-html[data-theme='light'] .project-filters button.selected {
+html[data-theme="light"] .project-filters button.selected {
   color: #fff;
 }
-html[data-theme='light'] .services-section,
-html[data-theme='light'] .contact-section {
+html[data-theme="light"] .services-section,
+html[data-theme="light"] .contact-section {
   background: #e9edf28a;
 }
-html[data-theme='light'] .contact-form input,
-html[data-theme='light'] .contact-form textarea {
+html[data-theme="light"] .contact-form input,
+html[data-theme="light"] .contact-form textarea {
   border-color: #5675a550;
 }
-html[data-theme='light'] .site-footer {
+html[data-theme="light"] .site-footer {
   background: #e7ecf3;
 }
-html[data-theme='light'] .footer-wordmark {
+html[data-theme="light"] .footer-wordmark {
   color: #253958;
 }
-html[data-theme='light'] .about-intro > a,
-html[data-theme='light'] .about-signature,
-html[data-theme='light'] .projects-footnote a {
+html[data-theme="light"] .about-intro > a,
+html[data-theme="light"] .about-signature,
+html[data-theme="light"] .projects-footnote a {
   color: #46638d;
 }
 

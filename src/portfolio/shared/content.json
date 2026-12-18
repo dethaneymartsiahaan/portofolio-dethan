@@ -291,27 +291,13 @@
       "id": "frontend",
       "title": "Frontend & Styling",
       "description": "Antarmuka yang interaktif, cepat, dan responsif di semua perangkat.",
-      "tools": [
-        "HTML5",
-        "CSS3",
-        "Tailwind CSS",
-        "TypeScript",
-        "JavaScript",
-        "Vite",
-        "React"
-      ]
+      "tools": ["HTML5", "CSS3", "Tailwind CSS", "TypeScript", "JavaScript", "Vite", "React"]
     },
     {
       "id": "backend",
       "title": "Backend & Database",
       "description": "Data, autentikasi, dan logika server untuk aplikasi yang benar-benar dipakai.",
-      "tools": [
-        "Supabase",
-        "MySQL / MariaDB",
-        "Laragon",
-        "HeidiSQL",
-        "Node.js"
-      ]
+      "tools": ["Supabase", "MySQL / MariaDB", "Laragon", "HeidiSQL", "Node.js"]
     },
     {
       "id": "ops",
@@ -340,13 +326,7 @@
       "challenge": "",
       "image": "/images/project-terrapin.png",
       "gallery": [],
-      "tools": [
-        "React",
-        "TypeScript",
-        "Leaflet",
-        "Supabase",
-        "Vercel"
-      ],
+      "tools": ["React", "TypeScript", "Leaflet", "Supabase", "Vercel"],
       "url": "https://terrapin-env.vercel.app/",
       "featured": true
     },
@@ -361,14 +341,7 @@
       "challenge": "",
       "image": "/images/project-sebingkai.png",
       "gallery": [],
-      "tools": [
-        "React",
-        "TypeScript",
-        "Tailwind CSS",
-        "WebRTC",
-        "Supabase",
-        "HTML5 Canvas"
-      ],
+      "tools": ["React", "TypeScript", "Tailwind CSS", "WebRTC", "Supabase", "HTML5 Canvas"],
       "url": "https://sebingkai-booth.vercel.app/",
       "featured": true
     },
@@ -405,12 +378,7 @@
       "challenge": "",
       "image": "/images/project-ethwash.png",
       "gallery": [],
-      "tools": [
-        "HTML5",
-        "CSS3",
-        "JavaScript",
-        "Vercel"
-      ],
+      "tools": ["HTML5", "CSS3", "JavaScript", "Vercel"],
       "url": "https://ethwash-laundry.vercel.app/",
       "featured": true
     },
@@ -425,12 +393,7 @@
       "challenge": "",
       "image": "/images/project-lokanikah.png",
       "gallery": [],
-      "tools": [
-        "HTML5",
-        "CSS3",
-        "JavaScript",
-        "Vercel"
-      ],
+      "tools": ["HTML5", "CSS3", "JavaScript", "Vercel"],
       "url": "https://loka-nikah.vercel.app/",
       "featured": true
     }

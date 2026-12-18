@@ -1,15 +1,15 @@
-import { useId } from 'react';
+import { useId } from "react";
 
 export default function Signature({
   text,
-  image = '',
-  className = '',
+  image = "",
+  className = "",
 }: {
   text: string;
   image?: string;
   className?: string;
 }) {
-  const maskId = `signature-${useId().replace(/:/g, '')}`;
+  const maskId = `signature-${useId().replace(/:/g, "")}`;
   if (!text && !image) return null;
   return (
     <span

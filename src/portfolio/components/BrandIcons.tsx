@@ -1,8 +1,10 @@
-import type { SVGProps } from 'react';
+import type { SVGProps } from "react";
 type IconProps = SVGProps<SVGSVGElement> & { size?: number };
 export function Github({ size = 20, ...props }: IconProps) {
   return (
     <svg
+      aria-hidden="true"
+      focusable="false"
       width={size}
       height={size}
       viewBox="0 0 24 24"
@@ -23,6 +25,8 @@ export function Github({ size = 20, ...props }: IconProps) {
 export function Instagram({ size = 20, ...props }: IconProps) {
   return (
     <svg
+      aria-hidden="true"
+      focusable="false"
       width={size}
       height={size}
       viewBox="0 0 24 24"
@@ -41,6 +45,8 @@ export function Instagram({ size = 20, ...props }: IconProps) {
 export function Linkedin({ size = 20, ...props }: IconProps) {
   return (
     <svg
+      aria-hidden="true"
+      focusable="false"
       width={size}
       height={size}
       viewBox="0 0 24 24"
